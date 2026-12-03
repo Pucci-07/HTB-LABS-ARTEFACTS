@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Thu Dec  3 11:28:23 2026 as: nmap -sCV -oA Sau-scan 10.129.93.105
+Host: 10.129.93.105 ()	Status: Up
+Host: 10.129.93.105 ()	Ports: 22/open/tcp//ssh//OpenSSH 8.2p1 Ubuntu 4ubuntu0.7 (Ubuntu Linux; protocol 2.0)/, 80/filtered/tcp//http///, 55555/open/tcp//http//Golang net|http server/	Ignored State: closed (997)
+# Nmap done at Thu Dec  3 11:29:22 2026 -- 1 IP address (1 host up) scanned in 58.51 seconds

@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Thu Dec  3 09:55:42 2026 as: nmap -sCV -Pn -oA Jerry-scan 10.129.93.98
+Host: 10.129.93.98 ()	Status: Up
+Host: 10.129.93.98 ()	Ports: 8080/open/tcp//http//Apache Tomcat|Coyote JSP engine 1.1/	Ignored State: filtered (999)
+# Nmap done at Thu Dec  3 09:56:21 2026 -- 1 IP address (1 host up) scanned in 39.09 seconds

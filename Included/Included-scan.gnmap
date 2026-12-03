@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Tue Nov 24 15:25:37 2026 as: nmap -sCV -oA Included-scan 10.129.95.185
+Host: 10.129.95.185 ()	Status: Up
+Host: 10.129.95.185 ()	Ports: 80/open/tcp//http//Apache httpd 2.4.29 ((Ubuntu))/	Ignored State: closed (999)
+# Nmap done at Tue Nov 24 15:26:20 2026 -- 1 IP address (1 host up) scanned in 43.11 seconds

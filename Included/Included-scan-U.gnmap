@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Tue Nov 24 15:27:19 2026 as: nmap -sCVU -oA Included-scan-U 10.129.95.185
+Host: 10.129.95.185 ()	Status: Up
+Host: 10.129.95.185 ()	Ports: 68/open|filtered/udp//dhcpc///, 69/open/udp//tftp//Netkit tftpd or atftpd/	Ignored State: closed (998)
+# Nmap done at Tue Nov 24 15:46:43 2026 -- 1 IP address (1 host up) scanned in 1164.31 seconds

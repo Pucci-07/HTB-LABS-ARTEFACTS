@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Tue Dec  1 18:26:20 2026 as: nmap -sCV -oA Management_UDP_scan -T5 10.129.244.176
+Host: 10.129.244.176 ()	Status: Up
+Host: 10.129.244.176 ()	Ports: 22/open/tcp//ssh//OpenSSH 9.6p1 Ubuntu 3ubuntu13.19 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//nginx 1.24.0 (Ubuntu)/, 443/open/tcp//ssl|https//nginx|1.24.0 (Ubuntu)/, 4444/open/tcp//ssl|krb524?///, 50389/open/tcp/////	Ignored State: closed (995)
+# Nmap done at Tue Dec  1 18:28:11 2026 -- 1 IP address (1 host up) scanned in 111.03 seconds
