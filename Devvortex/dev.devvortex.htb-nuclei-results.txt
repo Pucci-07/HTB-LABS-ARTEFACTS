@@ -1,0 +1,29 @@
+[cookies-without-secure] [javascript] [info] dev.devvortex.htb ["1daf6e3366587cf9ab315f8ef3b5ed78"]
+[waf-detect:nginxgeneric] [http] [info] http://dev.devvortex.htb/
+[CVE-2023-48795] [javascript] [medium] dev.devvortex.htb:22 ["Vulnerable to Terrapin"]
+[ssh-auth-methods] [javascript] [info] dev.devvortex.htb:22 ["["publickey","password"]"]
+[ssh-password-auth] [javascript] [info] dev.devvortex.htb:22
+[ssh-server-enumeration] [javascript] [info] dev.devvortex.htb:22 ["SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.9"]
+[ssh-sha1-hmac-algo] [javascript] [info] dev.devvortex.htb:22
+[openssh-detect] [tcp] [info] dev.devvortex.htb:22 ["SSH-2.0-OpenSSH_8.2p1 Ubuntu-4ubuntu0.9"]
+[robots-txt-endpoint:endpoints] [http] [info] http://dev.devvortex.htb/robots.txt ["/layouts/","/plugins/","/bin/","/cache/","/modules/","/joomla/administrator/","/api/","/cli/","/components/","/includes/","/language/","/tmp/","/installation/","/libraries/","/logs/","/administrator/"]
+[CVE-2023-23752] [http] [medium] http://dev.devvortex.htb/api/index.php/v1/config/application?public=true
+[robots-txt] [http] [info] http://dev.devvortex.htb/robots.txt
+[joomla-detect:version] [http] [info] http://dev.devvortex.htb/administrator/manifests/files/joomla.xml ["4.2.6"]
+[corebos-htaccess] [http] [info] http://dev.devvortex.htb/htaccess.txt
+[missing-sri] [http] [info] http://dev.devvortex.htb/ ["https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"]
+[email-extractor] [http] [info] http://dev.devvortex.htb/ ["contact@example.com"]
+[nginx-version] [http] [info] http://dev.devvortex.htb/ ["nginx/1.18.0"]
+[http-missing-security-headers:permissions-policy] [http] [info] http://dev.devvortex.htb/
+[http-missing-security-headers:x-content-type-options] [http] [info] http://dev.devvortex.htb/
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://dev.devvortex.htb/
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://dev.devvortex.htb/
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://dev.devvortex.htb/
+[http-missing-security-headers:strict-transport-security] [http] [info] http://dev.devvortex.htb/
+[http-missing-security-headers:content-security-policy] [http] [info] http://dev.devvortex.htb/
+[nginx-eol:version] [http] [info] http://dev.devvortex.htb/ ["1.18.0"]
+[missing-cookie-samesite-strict] [http] [info] http://dev.devvortex.htb/ ["1daf6e3366587cf9ab315f8ef3b5ed78=kdrpjian0081pku1m4te8oqsje; path=/; HttpOnly"]
+[tech-detect:bootstrap] [http] [info] http://dev.devvortex.htb/
+[tech-detect:google-font-api] [http] [info] http://dev.devvortex.htb/
+[tech-detect:nginx] [http] [info] http://dev.devvortex.htb/
+[tech-detect:lightbox] [http] [info] http://dev.devvortex.htb/

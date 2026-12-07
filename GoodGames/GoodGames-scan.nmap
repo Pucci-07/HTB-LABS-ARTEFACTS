@@ -1,0 +1,11 @@
+# Nmap 7.95 scan initiated Sat Dec  5 15:30:06 2026 as: nmap -sCV -oA GoodGames-scan 10.129.96.71
+Nmap scan report for shalongwangshangyule.GoodGames.htb (10.129.96.71)
+Host is up (0.19s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Werkzeug httpd 2.0.2 (Python 3.9.2)
+|_http-title: GoodGames | Community and Store
+|_http-server-header: Werkzeug/2.0.2 Python/3.9.2
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  5 15:30:34 2026 -- 1 IP address (1 host up) scanned in 28.15 seconds

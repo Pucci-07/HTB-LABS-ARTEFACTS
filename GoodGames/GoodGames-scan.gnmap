@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sat Dec  5 15:30:06 2026 as: nmap -sCV -oA GoodGames-scan 10.129.96.71
+Host: 10.129.96.71 (shalongwangshangyule.GoodGames.htb)	Status: Up
+Host: 10.129.96.71 (shalongwangshangyule.GoodGames.htb)	Ports: 80/open/tcp//http//Werkzeug httpd 2.0.2 (Python 3.9.2)/	Ignored State: closed (999)
+# Nmap done at Sat Dec  5 15:30:34 2026 -- 1 IP address (1 host up) scanned in 28.15 seconds

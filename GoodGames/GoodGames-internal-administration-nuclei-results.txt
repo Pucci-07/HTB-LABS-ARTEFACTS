@@ -1,0 +1,14 @@
+[missing-sri] [http] [info] http://internal-administration.goodgames.htb/login ["https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.27.0/moment.min.js","https://buttons.github.io/buttons.js"]
+[tech-detect:python] [http] [info] http://internal-administration.goodgames.htb/
+[form-detection] [http] [info] http://internal-administration.goodgames.htb/login
+[old-copyright] [http] [info] http://internal-administration.goodgames.htb/login ["Copyright 2020"]
+[http-missing-security-headers:strict-transport-security] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:referrer-policy] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:content-security-policy] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:permissions-policy] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:x-frame-options] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:x-content-type-options] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://internal-administration.goodgames.htb/login
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://internal-administration.goodgames.htb/login

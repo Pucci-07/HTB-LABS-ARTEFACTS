@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Dec  6 08:55:11 2026 as: nmap -sCV -oA sprindle-scan 10.129.36.196
+Host: 10.129.36.196 ()	Status: Up
+Host: 10.129.36.196 ()	Ports: 22/open/tcp//ssh//OpenSSH 10.2p1 Ubuntu 2ubuntu3.8 (Ubuntu Linux; protocol 2.0)/, 80/open/tcp//http//nginx 1.28.3 (Ubuntu)/	Ignored State: closed (998)
+# Nmap done at Sun Dec  6 08:56:00 2026 -- 1 IP address (1 host up) scanned in 48.27 seconds

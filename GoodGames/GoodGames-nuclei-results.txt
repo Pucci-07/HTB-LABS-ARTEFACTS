@@ -1,0 +1,17 @@
+[form-detection] [http] [info] http://10.129.96.71
+[http-missing-security-headers:permissions-policy] [http] [info] http://10.129.96.71
+[http-missing-security-headers:x-content-type-options] [http] [info] http://10.129.96.71
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] http://10.129.96.71
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] http://10.129.96.71
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] http://10.129.96.71
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] http://10.129.96.71
+[http-missing-security-headers:strict-transport-security] [http] [info] http://10.129.96.71
+[http-missing-security-headers:content-security-policy] [http] [info] http://10.129.96.71
+[http-missing-security-headers:x-frame-options] [http] [info] http://10.129.96.71
+[http-missing-security-headers:referrer-policy] [http] [info] http://10.129.96.71
+[options-method] [http] [info] http://10.129.96.71 ["HEAD, OPTIONS, GET"]
+[tech-detect:bootstrap] [http] [info] http://10.129.96.71
+[tech-detect:google-font-api] [http] [info] http://10.129.96.71
+[tech-detect:ionicons] [http] [info] http://10.129.96.71
+[tech-detect:python] [http] [info] http://10.129.96.71
+[missing-sri] [http] [info] http://10.129.96.71/ ["https://fonts.googleapis.com/css?family=Montserrat:400,700%7cOpen+Sans:400,700"]
